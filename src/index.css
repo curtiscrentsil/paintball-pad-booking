@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 120 15% 8%;
+    --foreground: 120 10% 95%;
+
+    --card: 120 12% 12%;
+    --card-foreground: 120 10% 95%;
+
+    --popover: 120 15% 10%;
+    --popover-foreground: 120 10% 95%;
+
+    --primary: 95 65% 35%;
+    --primary-foreground: 120 10% 98%;
+
+    --secondary: 24 95% 58%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 120 10% 20%;
+    --muted-foreground: 120 8% 60%;
+
+    --accent: 24 95% 58%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 120 10% 25%;
+    --input: 120 10% 25%;
+    --ring: 95 65% 45%;
+
+    --radius: 0.75rem;
+
+    /* Tactical gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(120 15% 8%) 0%, hsl(95 40% 15%) 100%);
+    --gradient-tactical: linear-gradient(180deg, hsl(120 15% 10%) 0%, hsl(95 30% 12%) 100%);
+    --gradient-accent: linear-gradient(90deg, hsl(24 95% 58%) 0%, hsl(35 95% 62%) 100%);
+    
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(95 65% 35% / 0.3);
+    --shadow-tactical: 0 10px 40px -10px hsl(0 0% 0% / 0.6);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 120 15% 8%;
+    --foreground: 120 10% 95%;
+
+    --card: 120 12% 12%;
+    --card-foreground: 120 10% 95%;
+
+    --popover: 120 15% 10%;
+    --popover-foreground: 120 10% 95%;
+
+    --primary: 95 65% 35%;
+    --primary-foreground: 120 10% 98%;
+
+    --secondary: 24 95% 58%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 120 10% 20%;
+    --muted-foreground: 120 8% 60%;
+
+    --accent: 24 95% 58%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 120 10% 25%;
+    --input: 120 10% 25%;
+    --ring: 95 65% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
